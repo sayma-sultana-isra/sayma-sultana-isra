@@ -1,6 +1,6 @@
 # Hello, I'm Sayma Sultana
 
-Computer Science undergraduate | Learning by building impactful projects  
+Computer Science graduate | Learning by building impactful projects  
 Passionate about Data Science, Cybersecurity & Real-world Tech Solutions
 
 ---
